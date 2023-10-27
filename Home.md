@@ -1,0 +1,3 @@
+Welcome to the LaloLibrary wiki!
+
+Eventually i'll be updating this... 
