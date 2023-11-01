@@ -14,7 +14,7 @@
 
  -- Algorithms --
 
-[Infix to Prefix](parsers.md)
+[[Infix To Prefix|parsers.md]
 
  -- **QOL** --
 
