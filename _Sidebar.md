@@ -1,16 +1,20 @@
-Contents
+# Wiki
 
 [Beginning](Home.md) 
 
 
 
--- **What's inside?** --
-
-[Parsers]()
 
 
+# Contents
 
--- **QOL** --
+## -- Algorithms --
+
+[Infix to Prefix](parsers.md)
+
+
+
+## -- **QOL** --
 
 [Utils](utils.md)
 
@@ -18,8 +22,8 @@ Contents
 
 
 
--- **Reinvented Concepts** --
+## -- **Reinvented Concepts** --
 
 [Physics](physics.md)
 
-[Data Structures]()
+[Data Structures](datastructures.md)
