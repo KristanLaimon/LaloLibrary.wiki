@@ -1,28 +1,28 @@
 # Wiki
 
+---
+
 [Beginning](Home.md) 
 
 
 
 
 
-*Contents*
+# Contents
 
-## -- Algorithms --
+---
+
+ -- Algorithms --
 
 [Infix to Prefix](parsers.md)
 
-
-
-## -- **QOL** --
+ -- **QOL** --
 
 [Utils](utils.md)
 
 [Forms Utils](formutils.md)
 
-
-
-## -- **Reinvented Concepts** --
+ -- **Reinvented Concepts** --
 
 [Physics](physics.md)
 
