@@ -6,7 +6,7 @@
 
 
 
-# Contents
+*Contents*
 
 ## -- Algorithms --
 
