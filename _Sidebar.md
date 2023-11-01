@@ -1,6 +1,6 @@
-# Wiki
-
 ---
+
+# Wiki
 
 [Beginning](Home.md) 
 
@@ -8,9 +8,9 @@
 
 
 
-# Contents
-
 ---
+
+# Contents
 
  -- Algorithms --
 
