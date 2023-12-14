@@ -43,3 +43,14 @@ Through CLI run the next command (this does the same thing but no GUI)
 ```
 dotnet add package LaloLibrary
 ```
+
+# What you can do?
+This library contains many reinvented data stuctures as:
+
+![image](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/d0380e80-3260-43a0-81db-02bfdc507d5b)
+
+- Forms
+Methods to draw on a Form using a picture box and bitmaps
+
+- Geometry And Physics (Minor Functionality)
+Useful classes for basic figures like Circles and Vectors
