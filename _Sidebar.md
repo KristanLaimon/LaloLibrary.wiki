@@ -2,7 +2,7 @@
 
 # Wiki
 
-[Home](Home.md)
+[Home](https://github.com/CristianLaimon/LaloLibrary/wiki)
 
 
 ---
