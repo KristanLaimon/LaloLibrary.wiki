@@ -33,10 +33,12 @@ dotnet build
 
 ## Automatically (Through Nuget Package)
 1. Go to "Manage Nuget Packages" from visual studio 
-![image](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/0d3190eb-b741-4fd9-90fa-c79c8d4b3208)
-2. Search and install it. That's it
-![Recording 2023-12-14 at 15 25 28](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/ac1c5c03-5607-4d21-896f-12b446509333)
 
+![image](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/0d3190eb-b741-4fd9-90fa-c79c8d4b3208)
+
+2. Search and install it. That's it
+
+![Recording 2023-12-14 at 15 25 28](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/ac1c5c03-5607-4d21-896f-12b446509333)
 
 Through CLI run the next command (this does the same thing but no GUI)
 ```
