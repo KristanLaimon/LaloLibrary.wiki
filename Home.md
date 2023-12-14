@@ -1,6 +1,6 @@
 Welcome to the LaloLibrary wiki!
 
-# Target
+# Basic Info
 This library targets all c#-.NET projects above .NET 6 Framework
 
 # Getting Started
@@ -28,8 +28,7 @@ dotnet build
 
 4. Inside bin/ folders you will find several files, the important one is "lalolibrary.dll"
 
-
-5. Extract this file and use it as an assembly reference to your project adding it to your root project or wherever you want to keep it 🦊 :
+5. Extract this file and use it as an assembly reference to your project adding it to your root project or wherever you want to keep it 🦊
 
 ## Automatically (Through Nuget Package)
 1. Go to "Manage Nuget Packages" from visual studio 
