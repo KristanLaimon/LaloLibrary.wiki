@@ -2,10 +2,7 @@
 
 # Wiki
 
-[Beginning](Home.md) 
-
-
-
+[Home](Home.md)
 
 
 ---
