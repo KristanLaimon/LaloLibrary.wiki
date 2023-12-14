@@ -48,6 +48,7 @@ dotnet add package LaloLibrary
 This library contains many reinvented data stuctures as:
 
 ![image](https://github.com/CristianLaimon/LaloLibrary/assets/114274872/d0380e80-3260-43a0-81db-02bfdc507d5b)
+
 Note: Some names are just to fit this library's name, but "lalo" doesn't mean anything relevant. Just for fun
 
 - Forms
